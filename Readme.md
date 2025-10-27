@@ -23,7 +23,8 @@ Rodapé (Footer) – com créditos e informações de contato
 
 HTML5 – Estrutura da página
 
-Algumas fotos da pagina
+
+🖼️ Exemplo Visual
 
 <img width="1350" height="598" alt="image" src="https://github.com/user-attachments/assets/987f6543-1cbd-47ff-a635-e7ae0d4dd8ea" />
 
@@ -32,12 +33,8 @@ Algumas fotos da pagina
 <img width="1350" height="169" alt="image" src="https://github.com/user-attachments/assets/9312f8df-70bd-4ec4-a66e-c0e479d9c676" />
 
 
-
-
 CSS3 – Estilos, layout e responsividade
 
 Google Fonts – Tipografia personalizada
 
 Flexbox / Grid – Organização dos elementos
-
-🖼️ Exemplo Visual
