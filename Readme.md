@@ -15,14 +15,6 @@ Demonstrar um pouco da história, cultura e pontos turísticos de Franca
 
 A página contém as seguintes seções:
 
-Cabeçalho (Header) – com o nome da cidade e o menu de navegação
-
-Imagem de destaque (Hero) – representando um ponto famoso da cidade
-
-Sobre Franca – breve resumo histórico e cultural
-
-Pontos Turísticos – galeria com imagens e descrições curtas
-
 Curiosidades – fatos interessantes sobre a cidade
 
 Rodapé (Footer) – com créditos e informações de contato
@@ -30,6 +22,17 @@ Rodapé (Footer) – com créditos e informações de contato
 💻 Tecnologias Utilizadas
 
 HTML5 – Estrutura da página
+
+Algumas fotos da pagina
+
+<img width="1350" height="598" alt="image" src="https://github.com/user-attachments/assets/987f6543-1cbd-47ff-a635-e7ae0d4dd8ea" />
+
+<img width="1345" height="555" alt="image" src="https://github.com/user-attachments/assets/83a55dfa-10b9-4a1d-9e68-6b123499b1b1" />
+
+<img width="1350" height="169" alt="image" src="https://github.com/user-attachments/assets/9312f8df-70bd-4ec4-a66e-c0e479d9c676" />
+
+
+
 
 CSS3 – Estilos, layout e responsividade
 
